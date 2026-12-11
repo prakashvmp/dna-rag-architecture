@@ -1,7 +1,7 @@
 # DNA-RAG: Isomorphic Causal Signal Indexing for Cross-Domain Retrieval and Antipattern Grounding
 
 **Author:** Prakash Palanisamy  
-**Paper:** [dna_rag_white_paper.pdf](./DNA=RAG White Paper.pdf)
+**Paper:** [dna_rag_white_paper.pdf](./dna_rag_white_paper.pdf)
 
 ## Overview
 Standard and Cyclic RAG architectures retrieve context based on semantic or lexical similarity, binding retrieval to surface-level domain vocabulary and introducing confirmation bias. 
